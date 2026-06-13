@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>duck game</title>
+    <link rel="stylesheet" href="styles.css" />
+ <style type="text/css" media="all">
+    body{
+  background-image: url('https://uploads.onecompiler.io/448cdhy6p/44pszzuwm/background.png');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+h1 {
+    text-align: center;
+    font-family: "Source Sans Pro", sans-serif;
+    font-weight: normal;
+    font-size: 60px;
+    background-color: rgb(196, 177, 177, 0.5);
+    color: black;
+}
+
+body {
+    background-color: powderblue;
+   
+}
+
+/*backgroundbutton{
+    color: powderblue;
+    padding-left: 0px;
+    padding-right: 0px;
+}*/
+h2{
+    background-color: greenyellow;
+}
+
+button{
+   color: rgba(0, 0, 0, 0) ;
+   border: none;
+}
+h3{height: 5px;} 
+ </style>
+ 
+ <link rel="icon" type="image/x-icon" href="https://uploads.onecompiler.io/448cdhy6p/44pszzuwm/duck%20game%20favicon.ico">
+ 
+  </head>
+ <body>
+<h1 id="text"><b>Shoot The Ducks</b></h1>
+</body>
+<body>  
+<!--<button type="button" style="width: 100%;" onclick='window.alert("Out of ammo, reloading...");'> -->
+</body>
+<body>
+<marquee scrollamount="
+50"> <button id="button1" style='background-color: transparent;
+   border= "none"' onclick='document.getElementById("text").innerHTML = "that was too easy, time for something more difficult"'>
+<img id="duck_cut_out1" src="https://uploads.onecompiler.io/448cdhy6p/44pszzuwm/duck_cut_out.png" width="125" height="125"> </button>
+</marquee>
+<br>
+<hr>
+</body>
+<body>
+<br>
+<marquee scrollamount="
+100"> <button id="button2" style='background-color: transparent; border: none;' onclick='document.getElementById("text").innerHTML = "Ok, but can you get the next one?"'>
+<img id="duck_cut_out2" src="https://uploads.onecompiler.io/448cdhy6p/44pszzuwm/duck_cut_out.png" width="125" height="125"> </button></marquee>
+<br>
+<hr>
+</body>
+<body>
+<br>
+<marquee scrollamount="
+150"> <button style="background-color: transparent; border: none;" onclick='document.getElementById("text").innerHTML = "wow, you should go outside and do this in real life"'>
+<img id="duck_cut_out3" src="https://uploads.onecompiler.io/448cdhy6p/44pszzuwm/duck_cut_out.png" width="125" height="125"> </button></marquee>
+<br>
+<hr>
+</body>
+<body>
+<br>
+<marquee scrollamount="
+250"> <button style='background-color: transparent; border: none;' onclick='document.getElementById("text").innerHTML = "YOU WIN!!!"'>
+<img id="duck_cut_out4" src="https://uploads.onecompiler.io/448cdhy6p/44pszzuwm/duck_cut_out.png" width="125" height="125"> </button></marquee>
+<br>
+<hr>
+</body>
+<!--</button>-->
+<body id="audiosection">
+ 
+<!--audio section-->
+<button type="button" style="width: 100%; background-color: transparent; " 
+onclick="document.getElementById('text').innerHTML ='SETTINGS CHANGED'">
+ <h2 id="menu"> 
+<marquee scrollamount="0">
+ <object id="music1" width="250" height="50"
+  data="https://musiclab.chromeexperiments.com/Song-Maker/embed/4765587932315648">
+   </object>
+   <object id="music2" width="250" height="50"
+   data="https://musiclab.chromeexperiments.com/Song-Maker/embed/6066690024144896">
+   </object>
+   <object id="music3" width="250" height="50"
+   data="https://musiclab.chromeexperiments.com/Song-Maker/embed/4997339804205056">
+   </object>
+
+   <!--hit box button-->
+   
+     <button style="color: rgba(0,0,0,.5);  width:100px; height:75px;" 
+     onclick="document.getElementById('duck_cut_out1').src='https://uploads.onecompiler.io/448cdhy6p/44pszzuwm/duck.jpeg'; document.getElementById('duck_cut_out2').src='https://uploads.onecompiler.io/448cdhy6p/44pszzuwm/duck.jpeg'; document.getElementById('duck_cut_out3').src='https://uploads.onecompiler.io/448cdhy6p/44pszzuwm/duck.jpeg'; document.getElementById('duck_cut_out4').src='https://uploads.onecompiler.io/448cdhy6p/44pszzuwm/duck.jpeg'";
+    > hit box </button>
+
+     <button style="color: rgba(0,0,0,.5);  width:100px; height:75px;" onclick="document.getElementById('menu').style.display = 'none'"> hide menu </button>
+   </marquee>
+
+   </h2>
+   </button>
+   <h3>
+   <button onclick="document.getElementById('menu').style.display = 'block'">  <img id="menu_icon" src="https://uploads.onecompiler.io/448cdhy6p/44pszzuwm/menu_icon.png" width="50" height="50">
+   </h3>
+
+
+ <!--onclick="document.getElementById('text').innerHTML ='settings changed'"-->
+</body>
+</html>
